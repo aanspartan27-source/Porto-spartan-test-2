@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aan Spartan, S.Pd. — Educator, Interpreter & Visual Storyteller</title>
+<meta name="description" content="Portfolio of Aan Spartan, S.Pd. — educator, interpreter and multimedia creator based in Yogyakarta, Indonesia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@0.462.0/dist/umd/lucide.min.js"></script>
+<style>
+:root{--bg:#F8F9F8;--card:#fff;--line:#E5E7EB;--mint-bg:#F2F8F4;--ink:#111827;--mute:#D1D5DB;--body:#4B5563;--soft:#6B7280;--mint:#5CE199;--mint2:#4ADE80}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.disp{font-family:'Plus Jakarta Sans','Inter',sans-serif;letter-spacing:-.03em}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--soft);display:inline-flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(92,225,153,.25),0 0 14px var(--mint)}
+.pill{display:inline-flex;align-items:center;gap:12px;border-radius:999px;font-weight:600;font-size:14px;transition:background .3s,color .3s,transform .3s}
+.pill .arr{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--ink);color:#fff}
+.pill-w{background:#fff;color:var(--ink);padding:6px 6px 6px 22px}
+.pill-w:hover,.pill-m:hover{background:var(--mint)}
+.pill-d{background:var(--ink);color:#fff;padding:6px 6px 6px 22px}.pill-d .arr{background:#fff;color:var(--ink)}.pill-d:hover{background:var(--mint);color:var(--ink)}
+.pill-m{background:var(--mint);color:var(--ink);padding:6px 6px 6px 24px}.pill-m:hover{background:#fff}
+.pill:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--mint2);outline-offset:3px}
+/* hero word reveal */
+.hw{display:inline-block;opacity:0;filter:blur(12px);transform:translateY(14px);animation:hw .9s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes hw{to{opacity:1;filter:none;transform:none}}
+/* about illuminate */
+.iw{color:var(--mute);transition:color .25s}
+/* tilted card */
+.tilt{transform:rotate(-10deg);box-shadow:0 2px 4px rgba(17,24,39,.04),0 12px 24px rgba(17,24,39,.06),0 40px 80px rgba(17,24,39,.10);transition:transform .6s}
+.tilt:hover{transform:rotate(-6deg) translateY(-6px)}
+/* track */
+.track-fill{width:0;transition:width 1.8s cubic-bezier(.3,.7,.2,1)}
+.badge{opacity:0;transform:scale(.6);transition:opacity .5s,transform .5s cubic-bezier(.3,1.5,.4,1)}
+.go .badge{opacity:1;transform:none}
+/* highlights */
+.hl{flex:0 0 min(78vw,300px);scroll-snap-align:start}
+.hl img{filter:grayscale(1);transition:filter .4s ease,transform .6s ease}
+.hl:hover img,.hl:focus-within img{filter:none;transform:scale(1.05)}
+#row{scrollbar-width:none}#row::-webkit-scrollbar{display:none}
+/* portfolio */
+.tab{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font-size:13px;font-weight:500;color:var(--body);transition:all .25s}
+.tab[aria-selected=true],.tab:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.cv-tab[aria-selected=true]{color:var(--ink);border-color:var(--mint2)}
+.vid:hover .play{background:var(--mint);color:var(--ink)}
+.node{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-size:13px;font-weight:600}
+/* footer */
+.wm{font-size:clamp(120px,28vw,420px);line-height:.8;font-weight:800;color:rgba(17,24,39,.07);letter-spacing:-.05em;user-select:none}
+.glow{background:radial-gradient(60% 70% at 50% 100%,rgba(92,225,153,.55),rgba(92,225,153,0) 70%)}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}.hw{opacity:1;filter:none}}
+</style>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<header id="top" class="relative h-screen min-h-[640px] overflow-hidden text-white">
+  <!-- REPLACE 'background.mp4' WITH YOUR OWN VIDEO FILENAME (keep the file in the same folder as index.html) -->
+  <video id="bg" class="absolute inset-0 w-full h-full object-cover" autoplay muted loop playsinline preload="metadata" src="background.mp4"></video>
+  <div class="absolute inset-0" style="background:linear-gradient(to bottom,rgba(17,24,39,.45),rgba(17,24,39,.65))"></div>
+
+  <nav class="absolute top-0 inset-x-0 z-20 flex items-center justify-between px-5 md:px-10 py-5" aria-label="Main">
+    <a href="#top" class="flex items-center gap-2 disp font-bold text-lg">
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="1" y="1" width="26" height="26" rx="8" stroke="#fff" stroke-width="2"/><path d="M19 9.5c-1-1.4-2.7-2-4.6-2-2.6 0-4.4 1.2-4.4 3.2 0 4.4 8.8 2.2 8.8 6.6 0 2-1.9 3.2-4.4 3.2-2 0-3.800-.7-4.800-2.100" stroke="#5CE199" stroke-width="2" stroke-linecap="round"/></svg>Spartan</a>
+    <ul class="hidden md:flex gap-8 text-sm">
+      <li><a class="opacity-90 hover:opacity-100 hover:text-[#5CE199] transition" href="#about">About</a></li>
+      <li><a class="opacity-90 hover:text-[#5CE199] transition" href="#expertise">Expertise</a></li>
+      <li><a class="opacity-90 hover:text-[#5CE199] transition" href="#highlights">Highlights</a></li>
+      <li><a class="opacity-90 hover:text-[#5CE199] transition" href="#portfolio">Portfolio</a></li>
+      <li><a class="opacity-90 hover:text-[#5CE199] transition" href="#experience">Experience</a></li>
+    </ul>
+    <a href="#contact" class="pill pill-w">Contact Me <span class="arr"><i data-lucide="arrow-right" class="w-4 h-4"></i></span></a>
+  </nav>
+
+  <div class="relative z-10 h-full flex flex-col items-center justify-center text-center px-6">
+    <h1 id="heroH" class="font-extrabold text-[44px] sm:text-6xl lg:text-7xl leading-[1.05] max-w-4xl">Educator, Interpreter &amp; Visual Storyteller</h1>
+    <p class="mt-6 max-w-2xl text-base md:text-lg text-white/85">Solving problems, bridging cultures, and empowering communities through English education, live interpreting, and documentary filmmaking.</p>
+    <a href="#portfolio" class="pill pill-w mt-9">Explore Portfolio <span class="arr"><i data-lucide="arrow-right" class="w-4 h-4"></i></span></a>
+  </div>
+
+  <button id="vt" class="absolute bottom-6 right-5 md:right-10 z-20 flex items-center gap-2 rounded-full bg-white/15 backdrop-blur border border-white/25 px-4 py-2 text-xs font-medium hover:bg-white/25 transition" aria-label="Pause or play background video">
+    <i data-lucide="pause" class="w-4 h-4"></i><span>Pause</span>
+  </button>
+  <button id="vm" class="absolute bottom-6 right-32 md:right-36 z-20 flex items-center gap-2 rounded-full bg-white/15 backdrop-blur border border-white/25 px-4 py-2 text-xs font-medium hover:bg-white/25 transition" aria-label="Mute or unmute background video">
+    <i data-lucide="volume-x" class="w-4 h-4"></i><span>Unmute</span>
+  </button>
+</header>
+
+<main>
+<!-- ============ ABOUT ============ -->
+<section id="about" class="max-w-7xl mx-auto px-5 md:px-10 py-24 md:py-36 grid lg:grid-cols-2 gap-12 items-center">
+  <div>
+    <span class="eyebrow">About Spartan</span>
+    <p id="ill" class="disp mt-8 text-[26px] md:text-[34px] leading-[1.25] font-semibold">I prefer the term 'Educator.' We work on almost anything—solving problems, designing learning experiences, and telling human stories to help the community be better. Based in Yogyakarta, I bridge classrooms, international stages, and visual media.</p>
+    <div class="mt-10 pt-6 border-t border-[var(--line)] text-sm text-[var(--body)] flex flex-wrap gap-x-6 gap-y-2">
+      <span class="font-semibold text-[var(--ink)]">Aan Spartan, S.Pd.</span>
+      <span>Master's Student in English Language Education, Sanata Dharma University</span>
+      <span>Yogyakarta, Indonesia</span>
+    </div>
+  </div>
+  <div class="relative aspect-square w-full max-w-[560px] mx-auto">
+    <canvas id="globe" class="w-full h-full" aria-label="Rotating dotted globe centered on Indonesia" role="img"></canvas>
+  </div>
+</section>
+
+<!-- ============ EXPERTISE ============ -->
+<section id="expertise" class="max-w-7xl mx-auto px-5 md:px-10 pb-24 md:pb-36 grid lg:grid-cols-2 gap-16 items-center">
+  <div>
+    <span class="eyebrow">Core Expertise</span>
+    <h2 class="mt-6 text-4xl md:text-5xl font-bold leading-[1.08]">Multifaceted Education &amp; Media Solutions</h2>
+    <ul id="pillars" class="mt-10 space-y-7"></ul>
+    <a href="#experience" class="pill pill-d mt-10">View Credentials <span class="arr"><i data-lucide="arrow-right" class="w-4 h-4"></i></span></a>
+  </div>
+  <div class="flex justify-center py-8">
+    <div class="tilt bg-white border border-[var(--line)] rounded-3xl p-6 w-full max-w-[400px]">
+      <div class="flex items-center justify-between mb-5"><span class="eyebrow">Verified Benchmarks</span><span class="text-xs text-[var(--soft)]">Live</span></div>
+      <div id="stats" class="divide-y divide-[var(--line)]"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRACK RECORD ============ -->
+<section id="impact" class="max-w-7xl mx-auto px-5 md:px-10 pb-24 md:pb-36">
+  <span class="eyebrow">Track Record</span>
+  <h2 class="mt-6 text-4xl md:text-5xl font-bold leading-[1.08] max-w-3xl">Bridging Classrooms, Global Forums &amp; Creative Production</h2>
+  <p class="mt-5 text-[var(--body)] max-w-2xl">From exchange programs in Tucson, Arizona to humanitarian media projects with UNICEF, RedR Indonesia, and BNPB.</p>
+
+  <div id="trk" class="relative mt-16 overflow-x-auto pb-4">
+    <div class="relative min-w-[720px] flex items-center justify-between h-24">
+      <div class="absolute left-8 right-8 top-1/2 -translate-y-1/2 h-3 rounded-full bg-[var(--line)] overflow-hidden"><div class="track-fill h-full rounded-full" style="background:linear-gradient(90deg,var(--mint2),var(--mint))"></div></div>
+      <div class="badge relative w-16 h-16 rounded-full bg-[var(--ink)] text-white grid place-items-center disp font-bold text-2xl" style="transition-delay:.1s">S</div>
+      <div id="badges" class="contents"></div>
+    </div>
+  </div>
+
+  <div class="mt-14 grid md:grid-cols-3 md:divide-x divide-[var(--line)] border-t border-[var(--line)]">
+    <div class="py-8 md:pr-8"><div class="disp text-6xl font-bold"><span data-n="7">0</span>+ <span class="text-2xl text-[var(--soft)]">Years</span></div><p class="mt-3 text-sm text-[var(--body)]">Teaching, tutoring &amp; coaching experience since 2018</p></div>
+    <div class="py-8 md:px-8"><div class="disp text-6xl font-bold"><span data-n="20">0</span>+ <span class="text-2xl text-[var(--soft)]">Productions</span></div><p class="mt-3 text-sm text-[var(--body)]">Documentaries, event teasers, animations &amp; humanitarian videos</p></div>
+    <div class="py-8 md:pl-8"><div class="disp text-6xl font-bold"><span data-n="15">0</span>+ <span class="text-2xl text-[var(--soft)]">Roles</span></div><p class="mt-3 text-sm text-[var(--body)]">International interpreter, MC, delegation coordinator &amp; volunteer</p></div>
+  </div>
+</section>
+
+<!-- ============ HIGHLIGHTS ============ -->
+<section id="highlights" class="py-24 md:py-32 border-t border-[var(--line)]">
+  <div class="max-w-7xl mx-auto px-5 md:px-10 flex items-end justify-between gap-6 flex-wrap">
+    <div>
+      <span class="eyebrow">Field &amp; Stage Highlights</span>
+      <h2 class="mt-6 text-4xl md:text-5xl font-bold leading-[1.08] max-w-2xl">Moments Across Education, Culture &amp; Leadership</h2>
+    </div>
+    <div class="flex gap-3">
+      <button id="prev" class="w-12 h-12 rounded-full border border-[var(--line)] bg-white grid place-items-center hover:bg-[var(--mint)] transition" aria-label="Previous"><i data-lucide="arrow-left" class="w-5 h-5"></i></button>
+      <button id="next" class="w-12 h-12 rounded-full border border-[var(--line)] bg-white grid place-items-center hover:bg-[var(--mint)] transition" aria-label="Next"><i data-lucide="arrow-right" class="w-5 h-5"></i></button>
+    </div>
+  </div>
+  <!-- REPLACE the 6 photos: put your own files in an "images" folder named highlight-1.jpg … highlight-6.jpg -->
+  <div id="row" class="mt-12 flex gap-5 overflow-x-auto snap-x px-5 md:px-10 cursor-grab select-none"></div>
+</section>
+
+<!-- ============ PORTFOLIO ============ -->
+<section id="portfolio" class="max-w-7xl mx-auto px-5 md:px-10 pb-24 md:pb-32">
+  <div class="rounded-3xl bg-[var(--mint-bg)] p-6 md:p-14">
+    <span class="eyebrow">Creative &amp; Instructional Works</span>
+    <div class="relative mx-auto mt-10 max-w-3xl h-56 md:h-64 hidden sm:block" aria-hidden="true">
+      <svg class="absolute inset-0 w-full h-full" viewBox="0 0 800 260" preserveAspectRatio="none"><g stroke="#5CE199" stroke-width="2" stroke-dasharray="5 6" fill="none"><path d="M400 130 C300 130 220 60 150 50"/><path d="M400 130 C400 160 400 200 400 215"/><path d="M400 130 C500 130 580 60 650 50"/></g></svg>
+      <div class="node absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 !bg-[var(--ink)] !text-white !px-7 !py-4 !text-base">Spartan Studio</div>
+      <div class="node absolute left-0 top-2">Humanitarian &amp; Event Films</div>
+      <div class="node absolute right-0 top-2">Sports &amp; Martial Arts Media</div>
+      <div class="node absolute left-1/2 -translate-x-1/2 bottom-0">Instructional &amp; Course Design</div>
+    </div>
+    <h2 class="mt-10 text-3xl md:text-4xl font-bold">Watch the work without leaving the page</h2>
+    <div id="tabs" class="mt-6 flex flex-wrap gap-2" role="tablist"></div>
+    <div id="grid" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+  </div>
+</section>
+
+<!-- ============ CV ============ -->
+<section id="experience" class="max-w-5xl mx-auto px-5 md:px-10 pb-24 md:pb-36">
+  <span class="eyebrow">Experience, Education &amp; Honors</span>
+  <h2 class="mt-6 text-4xl md:text-5xl font-bold leading-[1.08]">The full background, one tab at a time</h2>
+  <div id="cvtabs" class="mt-10 flex gap-1 overflow-x-auto border-b border-[var(--line)]" role="tablist"></div>
+  <ul id="cvlist" class="mt-2 divide-y divide-[var(--line)]"></ul>
+</section>
+
+<!-- ============ CTA ============ -->
+<section id="contact" class="max-w-7xl mx-auto px-5 md:px-10 pb-24 md:pb-32">
+  <span class="eyebrow">Let's Collaborate</span>
+  <div class="mt-8 grid lg:grid-cols-2 gap-14">
+    <div>
+      <h2 class="text-4xl md:text-6xl font-bold leading-[1.05]">Ready to create meaningful learning or visual experiences together?</h2>
+      <div class="mt-10 flex flex-wrap gap-x-8 gap-y-2 disp font-semibold text-[var(--soft)]"><span>Sanata Dharma University</span><span>UNICEF / RedR</span><span>AFS Indonesia</span><span>Angkasa Satu</span></div>
+    </div>
+    <div class="lg:pt-3">
+      <p class="text-lg text-[var(--body)] max-w-md">Whether it's a classroom program, a bilingual stage, or a story that needs filming and editing, send a message and let's talk about it.</p>
+      <a href="mailto:aanspartan27@gmail.com" class="pill pill-m mt-8">Start a Conversation <span class="arr"><i data-lucide="arrow-right" class="w-4 h-4"></i></span></a>
+      <ul class="mt-8 space-y-3 text-sm">
+        <li class="flex gap-3"><i data-lucide="mail" class="w-4 h-4 mt-0.5"></i><a class="hover:underline" href="mailto:aanspartan27@gmail.com">aanspartan27@gmail.com</a></li>
+        <li class="flex gap-3"><i data-lucide="phone" class="w-4 h-4 mt-0.5"></i><a class="hover:underline" href="https://wa.me/6285866552028">+62 858 6655 2028</a></li>
+        <li class="flex gap-3"><i data-lucide="map-pin" class="w-4 h-4 mt-0.5"></i><span>Demangan, Gondokusuman, Yogyakarta 55221</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="relative overflow-hidden border-t border-[var(--line)]">
+  <div class="max-w-7xl mx-auto px-5 md:px-10 pt-16 grid md:grid-cols-[1.6fr_1fr_1fr_1fr] gap-10 relative z-10">
+    <div>
+      <div class="disp font-bold text-xl">Spartan</div>
+      <p class="mt-3 text-sm text-[var(--body)] max-w-xs">Aan Spartan, S.Pd. — educator, interpreter and multimedia creator in Yogyakarta, Indonesia.</p>
+      <p class="mt-6 text-xs text-[var(--soft)]">© 2026 Aan Spartan. All rights reserved.</p>
+    </div>
+    <div><h3 class="text-sm font-semibold">Navigation</h3><ul class="mt-4 space-y-2 text-sm text-[var(--body)]"><li><a class="hover:text-[var(--ink)]" href="#about">About</a></li><li><a class="hover:text-[var(--ink)]" href="#expertise">Expertise</a></li><li><a class="hover:text-[var(--ink)]" href="#highlights">Highlights</a></li><li><a class="hover:text-[var(--ink)]" href="#experience">Experience</a></li></ul></div>
+    <div><h3 class="text-sm font-semibold">Portfolio</h3><ul class="mt-4 space-y-2 text-sm text-[var(--body)]"><li><a class="hover:text-[var(--ink)]" href="#portfolio">Humanitarian films</a></li><li><a class="hover:text-[var(--ink)]" href="#portfolio">Short films &amp; events</a></li><li><a class="hover:text-[var(--ink)]" href="#portfolio">Taekwondo media</a></li><li><a class="hover:text-[var(--ink)]" href="#portfolio">Instructional design</a></li></ul></div>
+    <div><h3 class="text-sm font-semibold">Connect</h3><ul class="mt-4 space-y-2 text-sm text-[var(--body)]"><li><a class="hover:text-[var(--ink)]" href="mailto:aanspartan27@gmail.com">Email</a></li><li><a class="hover:text-[var(--ink)]" href="https://wa.me/6285866552028">WhatsApp</a></li><li><!-- REPLACE with your exact LinkedIn profile URL --><a class="hover:text-[var(--ink)]" href="https://www.linkedin.com/search/results/all/?keywords=Aan%20Spartan">LinkedIn (Spartan, Spartan.)</a></li></ul></div>
+  </div>
+  <div class="relative h-[200px] md:h-[340px] mt-6">
+    <div class="absolute inset-0 glow"></div>
+    <div class="wm disp absolute inset-x-0 bottom-[-4%] text-center" aria-hidden="true">Spartan</div>
+  </div>
+</footer>
+
+<!-- Video modal -->
+<div id="modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-[rgba(17,24,39,.85)] p-4" role="dialog" aria-modal="true" aria-label="Video player">
+  <div class="w-full max-w-4xl">
+    <div class="flex justify-between items-center text-white mb-3"><span id="mt" class="disp font-semibold"></span>
+      <div class="flex items-center gap-4"><a id="ml" target="_blank" rel="noopener" class="text-sm underline">Open on YouTube</a><button id="mc" class="w-10 h-10 rounded-full bg-white/15 grid place-items-center hover:bg-[var(--mint)] hover:text-[var(--ink)]" aria-label="Close"><i data-lucide="x" class="w-5 h-5"></i></button></div></div>
+    <div class="aspect-video rounded-2xl overflow-hidden bg-black"><iframe id="mf" class="w-full h-full" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+  </div>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+const icon=n=>`<i data-lucide="${n}" class="w-5 h-5"></i>`;
+
+/* ---- Hero: staggered word reveal ---- */
+$('#heroH').innerHTML=$('#heroH').textContent.split(' ').map((w,i)=>`<span class="hw" style="animation-delay:${.15+i*.14}s">${w}</span>`).join(' ');
+
+/* ---- Video controls ---- */
+const bg=$('#bg');
+$('#vt').onclick=e=>{const b=e.currentTarget;if(bg.paused){bg.play();b.innerHTML='<i data-lucide="pause" class="w-4 h-4"></i><span>Pause</span>'}else{bg.pause();b.innerHTML='<i data-lucide="play" class="w-4 h-4"></i><span>Play</span>'}lucide.createIcons()};
+$('#vm').onclick=e=>{bg.muted=!bg.muted;e.currentTarget.innerHTML=bg.muted?'<i data-lucide="volume-x" class="w-4 h-4"></i><span>Unmute</span>':'<i data-lucide="volume-2" class="w-4 h-4"></i><span>Mute</span>';lucide.createIcons()};
+
+/* ---- Pillars & stats ---- */
+$('#pillars').innerHTML=[
+['graduation-cap','English Language Teaching & Curriculum Design','Standardized test prep (TOEIC / TKA), ESP, BIPA, and engaging instructional media development.'],
+['mic','Professional Interpreting & Moderation','Simultaneous/consecutive interpreting and bilingual MC/moderation for international humanitarian and cultural festivals.'],
+['clapperboard','Video Production & Motion Graphics','End-to-end cinematography, scriptwriting, Adobe Premiere Pro editing, and After Effects animation.'],
+['users','Youth Leadership & Taekwondo Coaching','2nd Dan Black Belt athlete coaching, international student liaison, and cross-cultural program coordination.']
+].map(p=>`<li class="flex gap-4"><span class="shrink-0 w-11 h-11 rounded-full bg-[var(--mint)]/25 text-[#0f7a45] grid place-items-center">${icon(p[0])}</span><div><h3 class="text-lg font-semibold">${p[1]}</h3><p class="mt-1 text-sm text-[var(--body)] max-w-md">${p[2]}</p></div></li>`).join('');
+$('#stats').innerHTML=[
+['GPA 3.83 / 4.00','B.Ed. English Language Education, Sanata Dharma University'],
+['CEFR C1 English','TOEFL ITP Score: 609'],
+['National Champion','UNESCHO #9 Microteaching Winner'],
+['2nd Dan Black Belt','Certified Taekwondo Coach & Gold Medalist'],
+['3 Languages','Bahasa Indonesia, Basa Jowo, English']
+].map(s=>`<div class="py-3.5 flex gap-3 items-start"><span class="mt-2 w-2 h-2 rounded-full bg-[var(--mint)] shadow-[0_0_10px_#5CE199] shrink-0"></span><div><div class="disp font-bold text-lg">${s[0]}</div><div class="text-xs text-[var(--soft)]">${s[1]}</div></div></div>`).join('');
+
+/* ---- Track badges ---- */
+$('#badges').innerHTML=[['ID','Indonesia'],['US','YES Exchange'],['UN','Humanitarian Media'],['ELT','Educator'],['TKD','2nd Dan']].map((b,i)=>`<div class="badge relative flex flex-col items-center" style="transition-delay:${.5+i*.35}s"><div class="w-16 h-16 rounded-full bg-white border-2 border-[var(--mint)] grid place-items-center disp font-bold text-sm shadow-sm">${b[0]}</div><span class="absolute top-[72px] text-xs text-[var(--body)] text-center w-24 leading-tight">${b[1]}</span></div>`).join('');
+const trk=$('#trk');
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){trk.classList.add('go');trk.querySelector('.track-fill').style.width='100%';o.disconnect()}}),{threshold:.4}).observe(trk);
+
+/* ---- Count-up ---- */
+const co=new IntersectionObserver((es,o)=>es.forEach(e=>{if(!e.isIntersecting)return;o.unobserve(e.target);const el=e.target,t=+el.dataset.n,s=performance.now();(function f(n){const p=Math.min((n-s)/1600,1);el.textContent=Math.round(t*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(s)}),{threshold:.6});
+document.querySelectorAll('[data-n]').forEach(el=>co.observe(el));
+
+/* ---- About: scroll text illumination ---- */
+const ill=$('#ill');ill.innerHTML=ill.textContent.split(' ').map(w=>`<span class="iw">${w}</span>`).join(' ');
+const iws=[...ill.children];
+function illum(){const r=ill.getBoundingClientRect(),h=innerHeight;const p=Math.min(Math.max((h*.85-r.top)/(r.height+h*.35),0),1);const k=p*iws.length;iws.forEach((w,i)=>w.style.color=i<k?'#111827':'#D1D5DB')}
+addEventListener('scroll',illum,{passive:true});illum();
+
+/* ---- Dotted halftone globe ---- */
+(function(){
+const cv=$('#globe'),c=cv.getContext('2d');let S=0;
+function size(){const d=devicePixelRatio||1,w=cv.clientWidth;cv.width=cv.height=w*d;S=w*d}
+size();addEventListener('resize',size);
+const LAND=[
+[[-168,66],[-140,70],[-95,72],[-60,60],[-55,48],[-80,25],[-97,18],[-85,10],[-105,22],[-125,40],[-135,58]],
+[[-80,10],[-60,10],[-35,-6],[-40,-22],[-58,-38],[-68,-55],[-75,-45],[-71,-18],[-81,-5]],
+[[-10,36],[-9,44],[0,50],[5,60],[30,70],[40,60],[30,45],[28,36]],
+[[-17,21],[-6,35],[10,37],[32,31],[43,12],[51,12],[40,-15],[33,-27],[19,-35],[12,-17],[9,4],[-8,4],[-17,14]],
+[[30,45],[40,60],[30,70],[100,77],[170,68],[140,50],[122,30],[110,20],[105,10],[100,2],[90,22],[78,8],[68,24],[56,26],[44,12],[36,31],[28,40]],
+[[114,-22],[130,-12],[142,-11],[153,-27],[146,-39],[130,-32],[115,-34]]];
+const IDN=[[95,5],[106,-6],[120,-9],[141,-9],[135,-1],[120,2],[108,2]];
+const inP=(x,y,P)=>{let r=false;for(let i=0,j=P.length-1;i<P.length;j=i++){const[a,b]=P[i],[m,n]=P[j];if((b>y)!=(n>y)&&x<(m-a)*(y-b)/(n-b)+a)r=!r}return r};
+const pts=[],N=3200;
+for(let i=0;i<N;i++){const lat=Math.asin(1-2*(i+.5)/N)*180/Math.PI,lon=((i*137.508)%360)-180;
+ const idn=inP(lon,lat,IDN);if(idn||LAND.some(P=>inP(lon,lat,P)))pts.push({lat:lat*Math.PI/180,lon:lon*Math.PI/180,m:idn})}
+const city={lat:-7.8*Math.PI/180,lon:110.4*Math.PI/180};
+let rot=-110.4*Math.PI/180+Math.PI,drag=false,lx=0,t=0;
+cv.onpointerdown=e=>{drag=true;lx=e.clientX;cv.setPointerCapture(e.pointerId)};cv.onpointerup=()=>drag=false;
+cv.onpointermove=e=>{if(drag){rot+=(e.clientX-lx)*.01;lx=e.clientX}};
+const P=(lat,lon)=>{const l=lon+rot,x=Math.cos(lat)*Math.sin(l),y=Math.sin(lat),z=Math.cos(lat)*Math.cos(l);return[x,y,z]};
+function draw(){t++;if(!drag)rot+=.0035;c.clearRect(0,0,S,S);const R=S*.45,cx=S/2,cy=S/2,tilt=.35,ct=Math.cos(tilt),st=Math.sin(tilt);
+ const g=c.createRadialGradient(cx-R*.3,cy-R*.3,R*.1,cx,cy,R);g.addColorStop(0,'#fff');g.addColorStop(1,'#EEF3EF');c.fillStyle=g;c.beginPath();c.arc(cx,cy,R,0,7);c.fill();c.strokeStyle='#E5E7EB';c.lineWidth=1.5;c.stroke();
+ for(const p of pts){let[x,y,z]=P(p.lat,p.lon);const y2=y*ct-z*st,z2=y*st+z*ct;if(z2<0)continue;
+  c.fillStyle=p.m?'#4ADE80':`rgba(17,24,39,${.25+.65*z2})`;c.beginPath();c.arc(cx+x*R,cy-y2*R,(p.m?2.6:1.9)*(S/700)*(.6+.6*z2),0,7);c.fill()}
+ let[x,y,z]=P(city.lat,city.lon);const y2=y*ct-z*st,z2=y*st+z*ct;
+ if(z2>0){const px=cx+x*R,py=cy-y2*R,pr=(8+6*Math.sin(t/14))*(S/700);c.fillStyle='rgba(92,225,153,.3)';c.beginPath();c.arc(px,py,pr+6,0,7);c.fill();c.fillStyle='#5CE199';c.beginPath();c.arc(px,py,5*(S/700),0,7);c.fill();c.fillStyle='#111827';c.font=`600 ${12*(S/700)}px Inter`;c.fillText('Yogyakarta',px+12,py-10)}
+ requestAnimationFrame(draw)}
+draw();
+})();
+
+/* ---- Highlights carousel ---- */
+const HL=[['6th CRAFT ANIMFEST','Interpreter & Host • Yogyakarta (2025)'],['UNESCHO #9 Competition','1st Place National Microteaching Winner (2024)'],['Karisma Event Nusantara','Presenter Selection for Angkasa Satu'],['Service Learning Program','Assistant Field Officer • Sanata Dharma University'],['SMAN 1 Cangkringan','Test Kemampuan Akademik (TKA) English Teacher'],['KL-YES Exchange Program','Exchange Student Awardee • Tucson, Arizona, USA (2019/2020)']];
+const row=$('#row');
+row.innerHTML=HL.map((h,i)=>`<article class="hl" tabindex="0"><div class="aspect-[4/5] rounded-2xl overflow-hidden bg-[var(--line)]"><img src="images/highlight-${i+1}.jpg" alt="${h[0]}" class="w-full h-full object-cover" draggable="false" loading="lazy"></div><h3 class="mt-4 text-lg font-bold">${h[0]}</h3><p class="mt-1 text-[11px] tracking-[.08em] uppercase text-[var(--soft)]">${h[1]}</p></article>`).join('');
+$('#next').onclick=()=>row.scrollBy({left:320,behavior:'smooth'});$('#prev').onclick=()=>row.scrollBy({left:-320,behavior:'smooth'});
+let dn=false,sx=0,sl=0;row.onpointerdown=e=>{dn=true;sx=e.clientX;sl=row.scrollLeft;row.style.scrollSnapType='none'};
+addEventListener('pointerup',()=>{dn=false;row.style.scrollSnapType=''});row.onpointermove=e=>{if(dn)row.scrollLeft=sl-(e.clientX-sx)};
+
+/* ---- Portfolio ---- */
+const CATS={all:'All Works',hum:'Humanitarian & Documentary',film:'Short Films & Events',tkd:'Taekwondo Media',ins:'Instructional Design'};
+const V=[
+['hum','UNICEF, RedR & BNPB Documentation I','UmxrbJd-IZ0'],['hum','UNICEF, RedR & BNPB Documentation II','LYeU0xueXts'],
+['film','Kekantjan','m_VlYJ6BXK0'],['film','Babysteps','2aELN6tnYro'],['film','FLY with Art','68ojKSZzKGk'],['film','FLY with Art — Official Teaser','L1h7kFKREuY'],
+['film','Kreasi Film Proklamasi','t_co7g-n3Fk'],['film','Kreasi Film Proklamasi — Trailer','9-EYQljIc28'],['film','Profile MAN 1 Karanganyar','a10vnl50QI4'],['film','Tugas UAS Agama','NE6d6_HTCnc'],
+['tkd','Promote WT ASIA','2oEHHx1DKR8'],['tkd','Shijak Game On','EGO3BtRtFsA'],['tkd','Intro Taekwondo Karanganyar','b-0aEQu0mEI'],['tkd','UKT 2022 Jateng','8fOxfWSRN_o'],['tkd','Halalbihalal Wasit Jateng','bmZHxuX2VKM'],['tkd','UKT Kabupaten 2022','J2Jau06QyLM'],['tkd','Gasuku 2021','IN5jWxdWvrM'],['tkd','Teaser Piala Bupati 2021','G4_A--sj4Oo'],['tkd','Teaser UKT Kabupaten 2021','LGS-55H7ZxE'],['tkd','Coaching Clinic','VLzEAGBdOqI'],['tkd','Dokumentasi UKT Kabupaten April 2021','ynyZgVwykmI'],['tkd','Tutorial UKT Kabupaten April 2021','ak7jlVfmKso'],['tkd','Latihan Bersama','p20XxSuVqq4'],
+['ins','Kriya: Focused Reading & Writing + Service Product Design','','Curriculum & Study Buddy Program'],['ins','Standardized Testing Preparation: TOEIC Course','','Designed & executed for Queen English Course']];
+let cat='all';
+$('#tabs').innerHTML=Object.entries(CATS).map(([k,v])=>`<button class="tab" role="tab" data-c="${k}" aria-selected="${k==='all'}">${v}</button>`).join('');
+function grid(){$('#grid').innerHTML=V.filter(v=>cat==='all'||v[0]===cat).map(v=>v[2]?
+`<button class="vid text-left bg-white border border-[var(--line)] rounded-2xl overflow-hidden" data-id="${v[2]}" data-t="${v[1].replace(/"/g,'&quot;')}"><div class="relative aspect-video bg-[var(--line)]"><img src="https://i.ytimg.com/vi/${v[2]}/hqdefault.jpg" alt="" class="w-full h-full object-cover" loading="lazy" onerror="this.style.display='none'"><span class="play absolute right-3 bottom-3 w-11 h-11 rounded-full bg-white grid place-items-center transition">${icon('play')}</span></div><div class="p-4"><div class="text-[11px] tracking-[.08em] uppercase text-[var(--soft)]">${CATS[v[0]]}</div><div class="mt-1 font-semibold leading-snug">${v[1]}</div></div></button>`:
+`<div class="bg-white border border-[var(--line)] rounded-2xl p-6 flex flex-col justify-between min-h-[190px]"><span class="w-11 h-11 rounded-full bg-[var(--mint)]/25 text-[#0f7a45] grid place-items-center">${icon('book-open')}</span><div><div class="mt-6 text-[11px] tracking-[.08em] uppercase text-[var(--soft)]">${CATS.ins}</div><div class="mt-1 font-semibold leading-snug">${v[1]}</div><div class="text-sm text-[var(--body)] mt-1">${v[3]}</div></div></div>`).join('');lucide.createIcons()}
+$('#tabs').onclick=e=>{const b=e.target.closest('.tab');if(!b)return;cat=b.dataset.c;document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t===b));grid()};
+const md=$('#modal');
+function openV(id,t){$('#mt').textContent=t;$('#ml').href='https://www.youtube.com/watch?v='+id;$('#mf').src=`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;md.classList.remove('hidden');md.classList.add('flex');$('#mc').focus()}
+function closeV(){$('#mf').src='';md.classList.add('hidden');md.classList.remove('flex')}
+$('#grid').onclick=e=>{const b=e.target.closest('.vid');if(b)openV(b.dataset.id,b.dataset.t)};
+$('#mc').onclick=closeV;md.onclick=e=>{if(e.target===md)closeV()};addEventListener('keydown',e=>{if(e.key==='Escape')closeV()});
+
+/* ---- CV tabs ---- */
+const CV={
+'Work & Projects':[['Wakil Sekjen','Angkasa Satu'],['Interpreter','Re:write Panji 2026'],['Study Buddy','Kriya'],['Tentor','Bimbel Jawara'],['Video Editor','UNICEF, RedR Indonesia & BNPB Scale-up CCCP • Nov–Dec 2025'],['Interpreter','Craft Animation Festival 2025 • Oct–Nov 2025'],['Interpreter','UNICEF / RedR Disaster Risk Reduction Month, Mojokerto • Oct 2025'],['Tentor','Queen English Course • 2018–Present'],['Taekwondo Coach','Karanganyar Taekwondo School • 2020–Aug 2025'],['Student Staff','Sanata Dharma University International Office • 2024–Jul 2025'],['Extracurricular Teacher','Boston English Course • Aug 2024–Feb 2025']],
+'Education & Research':[['Master Program, English Language Education','Sanata Dharma University • Aug 2025–Present'],['Bachelor in Education (S.Pd.), English Language Education','Sanata Dharma University • 2021–Apr 2025 • GPA 3.83'],['Thesis','"Behind the Kicks: Figurative Language Features of Olympic Taekwondo Live Sports Commentary"'],['Key Coursework','Educational Psychology, School Management, Microteaching, ESP, Introduction to BIPA']],
+'Leadership & Volunteering':[['Returnee & Volunteer','Bina Antarbudaya / AFS Indonesia Chapter Semarang • 2020–Present'],['LO & International Helper','Jogjakarta International Kite Festival 2026'],['MC & Moderator','WAINI Vol 6 International Students Animation Festival 2026'],['Social Media Admin Volunteer','RedR Indonesia • Jul 2025–Present'],['Delegation Coordinator','Global Leadership Program (GLP) 2024'],['Documentation Coordinator','English Welcoming Days 2023 & English Action Days 2023'],['MC','English Welcoming Days 2022'],['Participant','Civic Education Week, Washington D.C. • Feb 2020'],['Front Desk Volunteer','Boys & Girls Club of America, Children\'s Museum of Tucson, BICAS • Tucson, Arizona • 2020']],
+'Awards & Certifications':[['Winner','UNESCHO #9 National Microteaching Competition • 2024'],['Gold Medalist','WT Asia Open 2021 & WT Asia Online Open Championship 2020'],['Winner','Reach+ 2020 Speech Competition'],['Runner-Up','Albacadabra 2020 Speech Competition'],['Awardee','YES Program 2019/2020 • Tucson, AZ'],['Silver (2019) & Bronze (2018) Medalist','POPDA Jateng Taekwondo'],['Certifications','TOEFL ITP (609) • Vocational Certificate in Multimedia (MAN 1 Karanganyar) • Taekwondo 2nd Dan Black Belt']]};
+const ks=Object.keys(CV);let cur=ks[0];
+function cv(){$('#cvtabs').innerHTML=ks.map(k=>`<button class="cv-tab whitespace-nowrap px-4 py-3 text-sm font-semibold text-[var(--soft)] border-b-2 border-transparent hover:text-[var(--ink)]" role="tab" data-k="${k}" aria-selected="${k===cur}">${k}</button>`).join('');
+$('#cvlist').innerHTML=CV[cur].map(r=>`<li class="py-4 grid sm:grid-cols-[1fr_1.4fr] gap-1 sm:gap-6"><span class="font-semibold">${r[0]}</span><span class="text-sm text-[var(--body)]">${r[1]}</span></li>`).join('')}
+$('#cvtabs').onclick=e=>{const b=e.target.closest('.cv-tab');if(b){cur=b.dataset.k;cv()}};cv();
+
+grid();lucide.createIcons();
+</script>
+</body>
+</html>
