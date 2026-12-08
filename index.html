@@ -56,9 +56,10 @@ h1,h2,h3,.disp{font-family:'Plus Jakarta Sans','Inter',sans-serif;letter-spacing
 <body>
 
 <!-- ============ HERO ============ -->
-<header id="top" class="relative h-screen min-h-[640px] overflow-hidden text-white">
-  <!-- REPLACE 'background.mp4' WITH YOUR OWN VIDEO FILENAME (keep the file in the same folder as index.html) -->
-  <video id="bg" class="absolute inset-0 w-full h-full object-cover" autoplay muted loop playsinline preload="metadata" src="background.mp4"></video>
+<header id="top" class="relative h-screen min-h-[640px] overflow-hidden bg-[#111827] text-white">
+  <video id="bg" class="absolute inset-0 w-full h-full object-cover" autoplay muted loop playsinline preload="auto">
+    <source src="background.mp4" type="video/mp4">
+  </video>
   <div class="absolute inset-0" style="background:linear-gradient(to bottom,rgba(17,24,39,.45),rgba(17,24,39,.65))"></div>
 
   <nav class="absolute top-0 inset-x-0 z-20 flex items-center justify-between px-5 md:px-10 py-5" aria-label="Main">
@@ -239,9 +240,15 @@ const icon=n=>`<i data-lucide="${n}" class="w-5 h-5"></i>`;
 $('#heroH').innerHTML=$('#heroH').textContent.split(' ').map((w,i)=>`<span class="hw" style="animation-delay:${.15+i*.14}s">${w}</span>`).join(' ');
 
 /* ---- Video controls ---- */
-const bg=$('#bg');
-$('#vt').onclick=e=>{const b=e.currentTarget;if(bg.paused){bg.play();b.innerHTML='<i data-lucide="pause" class="w-4 h-4"></i><span>Pause</span>'}else{bg.pause();b.innerHTML='<i data-lucide="play" class="w-4 h-4"></i><span>Play</span>'}lucide.createIcons()};
-$('#vm').onclick=e=>{bg.muted=!bg.muted;e.currentTarget.innerHTML=bg.muted?'<i data-lucide="volume-x" class="w-4 h-4"></i><span>Unmute</span>':'<i data-lucide="volume-2" class="w-4 h-4"></i><span>Mute</span>';lucide.createIcons()};
+const bg=$('#bg'),vt=$('#vt'),vm=$('#vm');
+const syncVt=()=>{vt.innerHTML=bg.paused?'<i data-lucide="play" class="w-4 h-4"></i><span>Play</span>':'<i data-lucide="pause" class="w-4 h-4"></i><span>Pause</span>';lucide.createIcons()};
+const syncVm=()=>{vm.innerHTML=bg.muted?'<i data-lucide="volume-x" class="w-4 h-4"></i><span>Unmute</span>':'<i data-lucide="volume-2" class="w-4 h-4"></i><span>Mute</span>';lucide.createIcons()};
+bg.muted=true;bg.defaultMuted=true;bg.playsInline=true;
+bg.addEventListener('play',syncVt);bg.addEventListener('pause',syncVt);bg.addEventListener('volumechange',syncVm);
+const tryPlay=()=>{const p=bg.play();if(p&&p.catch)p.catch(()=>{syncVt();const unlock=()=>{bg.play().catch(()=>{});removeEventListener('pointerdown',unlock);removeEventListener('keydown',unlock)};addEventListener('pointerdown',unlock,{once:true});addEventListener('keydown',unlock,{once:true})})};
+if(bg.readyState>=2)tryPlay();else bg.addEventListener('canplay',tryPlay,{once:true});
+vt.onclick=()=>{if(bg.paused)bg.play();else bg.pause()};
+vm.onclick=()=>{bg.muted=!bg.muted};
 
 /* ---- Pillars & stats ---- */
 $('#pillars').innerHTML=[
@@ -308,7 +315,7 @@ draw();
 /* ---- Highlights carousel ---- */
 const HL=[['6th CRAFT ANIMFEST','Interpreter & Host • Yogyakarta (2025)'],['UNESCHO #9 Competition','1st Place National Microteaching Winner (2024)'],['Karisma Event Nusantara','Presenter Selection for Angkasa Satu'],['Service Learning Program','Assistant Field Officer • Sanata Dharma University'],['SMAN 1 Cangkringan','Test Kemampuan Akademik (TKA) English Teacher'],['KL-YES Exchange Program','Exchange Student Awardee • Tucson, Arizona, USA (2019/2020)']];
 const row=$('#row');
-row.innerHTML=HL.map((h,i)=>`<article class="hl" tabindex="0"><div class="aspect-[4/5] rounded-2xl overflow-hidden bg-[var(--line)]"><img src="images/highlight-${i+1}.jpg" alt="${h[0]}" class="w-full h-full object-cover" draggable="false" loading="lazy"></div><h3 class="mt-4 text-lg font-bold">${h[0]}</h3><p class="mt-1 text-[11px] tracking-[.08em] uppercase text-[var(--soft)]">${h[1]}</p></article>`).join('');
+row.innerHTML=HL.map((h,i)=>`<article class="hl" tabindex="0"><div class="aspect-[4/5] rounded-2xl overflow-hidden bg-[var(--line)]"><img src="highlight-${i+1}.jpg" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='images/highlight-${i+1}.jpg'}" alt="${h[0]}" class="w-full h-full object-cover" draggable="false" loading="lazy"></div><h3 class="mt-4 text-lg font-bold">${h[0]}</h3><p class="mt-1 text-[11px] tracking-[.08em] uppercase text-[var(--soft)]">${h[1]}</p></article>`).join('');
 $('#next').onclick=()=>row.scrollBy({left:320,behavior:'smooth'});$('#prev').onclick=()=>row.scrollBy({left:-320,behavior:'smooth'});
 let dn=false,sx=0,sl=0;row.onpointerdown=e=>{dn=true;sx=e.clientX;sl=row.scrollLeft;row.style.scrollSnapType='none'};
 addEventListener('pointerup',()=>{dn=false;row.style.scrollSnapType=''});row.onpointermove=e=>{if(dn)row.scrollLeft=sl-(e.clientX-sx)};
