@@ -137,9 +137,9 @@ h1,h2,h3,.disp{font-family:'Plus Jakarta Sans','Inter',sans-serif;letter-spacing
   </div>
 
   <div class="mt-14 grid md:grid-cols-3 md:divide-x divide-[var(--line)] border-t border-[var(--line)]">
-    <div class="py-8 md:pr-8"><div class="disp text-6xl font-bold"><span data-n="7">0</span>+ <span class="text-2xl text-[var(--soft)]">Years</span></div><p class="mt-3 text-sm text-[var(--body)]">Teaching, tutoring &amp; coaching experience since 2018</p></div>
+    <div class="py-8 md:pr-8"><div class="disp text-6xl font-bold"><span data-n="8">0</span>+ <span class="text-2xl text-[var(--soft)]">Years</span></div><p class="mt-3 text-sm text-[var(--body)]">Teaching, tutoring &amp; coaching experience since 2018</p></div>
     <div class="py-8 md:px-8"><div class="disp text-6xl font-bold"><span data-n="20">0</span>+ <span class="text-2xl text-[var(--soft)]">Productions</span></div><p class="mt-3 text-sm text-[var(--body)]">Documentaries, event teasers, animations &amp; humanitarian videos</p></div>
-    <div class="py-8 md:pl-8"><div class="disp text-6xl font-bold"><span data-n="15">0</span>+ <span class="text-2xl text-[var(--soft)]">Roles</span></div><p class="mt-3 text-sm text-[var(--body)]">International interpreter, MC, delegation coordinator &amp; volunteer</p></div>
+    <div class="py-8 md:pl-8"><div class="disp text-6xl font-bold"><span data-n="20">0</span>+ <span class="text-2xl text-[var(--soft)]">Roles</span></div><p class="mt-3 text-sm text-[var(--body)]">International interpreter, MC, proposal presenter &amp; volunteer</p></div>
   </div>
 </section>
 
@@ -313,9 +313,18 @@ draw();
 })();
 
 /* ---- Highlights carousel ---- */
-const HL=[['6th CRAFT ANIMFEST','Interpreter & Host • Yogyakarta (2025)'],['UNESCHO #9 Competition','1st Place National Microteaching Winner (2024)'],['Karisma Event Nusantara','Presenter Selection for Angkasa Satu'],['Service Learning Program','Assistant Field Officer • Sanata Dharma University'],['SMAN 1 Cangkringan','Test Kemampuan Akademik (TKA) English Teacher'],['KL-YES Exchange Program','Exchange Student Awardee • Tucson, Arizona, USA (2019/2020)']];
+const HL=[
+['ASEAN Panji Festival: Re:Write Panji 2026','Interpreter & Translator • Surakarta (2026)','highlight-7.jpg'],
+['6th Craft Animfest × PBI USD','Animation Translation Collaboration PIC • Yogyakarta','highlight-8.jpg'],
+['6th CRAFT ANIMFEST','Interpreter & Host • Yogyakarta (2025)','highlight-1.jpg'],
+['UNESCHO #9 Competition','1st Place National Microteaching Winner (2024)','highlight-2.jpg'],
+['Karisma Event Nusantara','Presenter Selection for Angkasa Satu','highlight-3.jpg'],
+['Service Learning Program','Assistant Field Officer • Sanata Dharma University','highlight-4.jpg'],
+['SMAN 1 Cangkringan','Test Kemampuan Akademik (TKA) English Teacher','highlight-5.jpg'],
+['KL-YES Exchange Program','Exchange Student Awardee • Tucson, Arizona, USA (2019/2020)','highlight-6.jpg']
+];
 const row=$('#row');
-row.innerHTML=HL.map((h,i)=>`<article class="hl" tabindex="0"><div class="aspect-[4/5] rounded-2xl overflow-hidden bg-[var(--line)]"><img src="highlight-${i+1}.jpg" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='images/highlight-${i+1}.jpg'}" alt="${h[0]}" class="w-full h-full object-cover" draggable="false" loading="lazy"></div><h3 class="mt-4 text-lg font-bold">${h[0]}</h3><p class="mt-1 text-[11px] tracking-[.08em] uppercase text-[var(--soft)]">${h[1]}</p></article>`).join('');
+row.innerHTML=HL.map(h=>`<article class="hl" tabindex="0"><div class="aspect-[4/5] rounded-2xl overflow-hidden bg-[var(--line)]"><img src="${h[2]}" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='images/${h[2]}'}" alt="${h[0]}" class="w-full h-full object-cover" draggable="false" loading="lazy"></div><h3 class="mt-4 text-lg font-bold">${h[0]}</h3><p class="mt-1 text-[11px] tracking-[.08em] uppercase text-[var(--soft)]">${h[1]}</p></article>`).join('');
 $('#next').onclick=()=>row.scrollBy({left:320,behavior:'smooth'});$('#prev').onclick=()=>row.scrollBy({left:-320,behavior:'smooth'});
 let dn=false,sx=0,sl=0;row.onpointerdown=e=>{dn=true;sx=e.clientX;sl=row.scrollLeft;row.style.scrollSnapType='none'};
 addEventListener('pointerup',()=>{dn=false;row.style.scrollSnapType=''});row.onpointermove=e=>{if(dn)row.scrollLeft=sl-(e.clientX-sx)};
@@ -325,7 +334,7 @@ const CATS={all:'All Works',hum:'Humanitarian & Documentary',film:'Short Films &
 const V=[
 ['hum','UNICEF, RedR & BNPB Documentation I','UmxrbJd-IZ0'],['hum','UNICEF, RedR & BNPB Documentation II','LYeU0xueXts'],
 ['film','Kekantjan','m_VlYJ6BXK0'],['film','Babysteps','2aELN6tnYro'],['film','FLY with Art','68ojKSZzKGk'],['film','FLY with Art — Official Teaser','L1h7kFKREuY'],
-['film','Kreasi Film Proklamasi','t_co7g-n3Fk'],['film','Kreasi Film Proklamasi — Trailer','9-EYQljIc28'],['film','Profile MAN 1 Karanganyar','a10vnl50QI4'],['film','Tugas UAS Agama','NE6d6_HTCnc'],
+['film','Kreasi Film Proklamasi','t_co7g-n3Fk'],['film','Kreasi Film Proklamasi — Trailer','9-EYQljIc28'],['film','Profile MAN 1 Karanganyar during Pandemic','a10vnl50QI4'],['film','Tugas UAS Agama','NE6d6_HTCnc'],
 ['tkd','Promote WT ASIA','2oEHHx1DKR8'],['tkd','Shijak Game On','EGO3BtRtFsA'],['tkd','Intro Taekwondo Karanganyar','b-0aEQu0mEI'],['tkd','UKT 2022 Jateng','8fOxfWSRN_o'],['tkd','Halalbihalal Wasit Jateng','bmZHxuX2VKM'],['tkd','UKT Kabupaten 2022','J2Jau06QyLM'],['tkd','Gasuku 2021','IN5jWxdWvrM'],['tkd','Teaser Piala Bupati 2021','G4_A--sj4Oo'],['tkd','Teaser UKT Kabupaten 2021','LGS-55H7ZxE'],['tkd','Coaching Clinic','VLzEAGBdOqI'],['tkd','Dokumentasi UKT Kabupaten April 2021','ynyZgVwykmI'],['tkd','Tutorial UKT Kabupaten April 2021','ak7jlVfmKso'],['tkd','Latihan Bersama','p20XxSuVqq4'],
 ['ins','Kriya: Focused Reading & Writing + Service Product Design','','Curriculum & Study Buddy Program'],['ins','Standardized Testing Preparation: TOEIC Course','','Designed & executed for Queen English Course']];
 let cat='all';
@@ -342,10 +351,58 @@ $('#mc').onclick=closeV;md.onclick=e=>{if(e.target===md)closeV()};addEventListen
 
 /* ---- CV tabs ---- */
 const CV={
-'Work & Projects':[['Wakil Sekjen','Angkasa Satu'],['Interpreter','Re:write Panji 2026'],['Study Buddy','Kriya'],['Tentor','Bimbel Jawara'],['Video Editor','UNICEF, RedR Indonesia & BNPB Scale-up CCCP • Nov–Dec 2025'],['Interpreter','Craft Animation Festival 2025 • Oct–Nov 2025'],['Interpreter','UNICEF / RedR Disaster Risk Reduction Month, Mojokerto • Oct 2025'],['Tentor','Queen English Course • 2018–Present'],['Taekwondo Coach','Karanganyar Taekwondo School • 2020–Aug 2025'],['Student Staff','Sanata Dharma University International Office • 2024–Jul 2025'],['Extracurricular Teacher','Boston English Course • Aug 2024–Feb 2025']],
-'Education & Research':[['Master Program, English Language Education','Sanata Dharma University • Aug 2025–Present'],['Bachelor in Education (S.Pd.), English Language Education','Sanata Dharma University • 2021–Apr 2025 • GPA 3.83'],['Thesis','"Behind the Kicks: Figurative Language Features of Olympic Taekwondo Live Sports Commentary"'],['Key Coursework','Educational Psychology, School Management, Microteaching, ESP, Introduction to BIPA']],
-'Leadership & Volunteering':[['Returnee & Volunteer','Bina Antarbudaya / AFS Indonesia Chapter Semarang • 2020–Present'],['LO & International Helper','Jogjakarta International Kite Festival 2026'],['MC & Moderator','WAINI Vol 6 International Students Animation Festival 2026'],['Social Media Admin Volunteer','RedR Indonesia • Jul 2025–Present'],['Delegation Coordinator','Global Leadership Program (GLP) 2024'],['Documentation Coordinator','English Welcoming Days 2023 & English Action Days 2023'],['MC','English Welcoming Days 2022'],['Participant','Civic Education Week, Washington D.C. • Feb 2020'],['Front Desk Volunteer','Boys & Girls Club of America, Children\'s Museum of Tucson, BICAS • Tucson, Arizona • 2020']],
-'Awards & Certifications':[['Winner','UNESCHO #9 National Microteaching Competition • 2024'],['Gold Medalist','WT Asia Open 2021 & WT Asia Online Open Championship 2020'],['Winner','Reach+ 2020 Speech Competition'],['Runner-Up','Albacadabra 2020 Speech Competition'],['Awardee','YES Program 2019/2020 • Tucson, AZ'],['Silver (2019) & Bronze (2018) Medalist','POPDA Jateng Taekwondo'],['Certifications','TOEFL ITP (609) • Vocational Certificate in Multimedia (MAN 1 Karanganyar) • Taekwondo 2nd Dan Black Belt']]};
+'Work & Projects':[
+['Proposal Presenter','Jogjakarta International Kite Festival 2027 (Kurasi Karisma Event Nusantara 2027) • Yogyakarta • Nov 2026'],
+['Interpreter & Translator','ASEAN Festival & Seminar Re:Write Panji 2026 • Surakarta • Oct 2026'],
+['Interpreter, Translator & Hospitality Desk','Craft Animfest 2026 • Yogyakarta • Oct 2026'],
+['Animation Translation Collaboration PIC','6th Craft Animfest × PBI Universitas Sanata Dharma • Yogyakarta • 2026'],
+['Proposal Designer & Videographer','Angkasa Satu • Yogyakarta • Jul 2026–Present'],
+['Study Buddy','Kriya'],
+['English Extracurricular Program Developer & Teacher','SMAN 1 Depok, Babarsari • Yogyakarta • Aug–Nov 2026'],
+['Teacher — English Standardised Test (TKA) Prep','Bimbel FOCUS • Yogyakarta (Distance Learning) • Jul–Sep 2026'],
+['Teacher — English Standardised Test (TKA) Prep','SMAN 1 Cangkringan • Yogyakarta • Mar–Sep 2026'],
+['Video Editor','UNICEF, RedR Indonesia & BNPB Scale-up CCCP • Yogyakarta • Nov–Dec 2025'],
+['Interpreter','Craft Animation Festival 2025 • Yogyakarta • Oct–Nov 2025'],
+['Interpreter','UNICEF / RedR Disaster Risk Reduction Month • Mojokerto • Oct 2025'],
+['Tentor','Queen English Course • Karanganyar, Jawa Tengah • 2018–Present'],
+['Taekwondo Coach','Karanganyar Taekwondo School • 2020–Aug 2025'],
+['Student Staff','Sanata Dharma University International Office • Yogyakarta • 2024–Jul 2025'],
+['Extracurricular Teacher','Boston English Course • Yogyakarta • Aug 2024–Feb 2025']
+],
+'Education & Research':[
+['Master Program, English Language Education','Sanata Dharma University • Aug 2025–Present'],
+['Bachelor in Education (S.Pd.), English Language Education','Sanata Dharma University • 2021–Apr 2025 • GPA 3.83'],
+['Thesis','"Behind the Kicks: Figurative Language Features of Olympic Taekwondo Live Sports Commentary"'],
+['Key Coursework','Educational Psychology, School Management, Microteaching, ESP, Introduction to BIPA'],
+['High School & Exchange','MAN 1 Karanganyar (IPS Keterampilan Multimedia) & Catalina High School, Tucson, AZ • 2018–2021'],
+['Junior High & Elementary','MTsN 2 Karanganyar (2016–2018) • SDKE Mangunan, Sanggar Anak Alam, PKBM Paket A']
+],
+'Leadership & Volunteering':[
+['Returnee & Volunteer','Bina Antarbudaya / AFS Indonesia Chapter Semarang • 2020–Present'],
+['LO & International Helper','Jogjakarta International Kite Festival 2026 • Jul 2026'],
+['Master of Ceremony & Moderator','WAINI Vol 6: International Students Animation Festival • Yogyakarta • Apr–May 2026'],
+['Social Media Admin Volunteer','RedR Indonesia • Yogyakarta • Jul 2025–Present'],
+['Delegation Coordinator','Global Leadership Program (GLP) 2024 • Yogyakarta • Aug 2024'],
+['Documentation Coordinator','English Welcoming Days 2023 (Jul–Aug 2023) & English Action Days 2023 (May 2023)'],
+['Master of Ceremonies','English Welcoming Days 2022 • Yogyakarta • Jul–Aug 2022'],
+['Participant','Civic Education Week • Washington, D.C. • Feb 2020'],
+['Front Desk Volunteer','Boys & Girls Club of America (2020), Children\'s Museum of Tucson (2020), BICAS (Feb 2020) • Tucson, AZ']
+],
+'Awards & Certifications':[
+['Winner','UNESCHO #9 National Microteaching Competition • Yogyakarta • 2024'],
+['Gold Medalist','WT Asia Open 2021 & WT Asia Online Open Championship 2020 (Colour Belt Division)'],
+['Winner','Reach+ 2020 Speech Competition'],
+['Runner-Up','Albacadabra 2020 Speech Competition'],
+['Awardee','YES Program 2019/2020 • Exchange Student • Tucson, Arizona'],
+['Silver (2019) & Bronze (2018) Medalist','POPDA Jateng Cabor Taekwondo • Semarang, Central Java'],
+['Certifications','TOEFL ITP Score 609 (Feb 2020) • Vocational Certificate in Multimedia (MAN 1 Karanganyar) • Taekwondo 2nd Dan Black Belt (May 2025)']
+],
+'Skills & Interests':[
+['Media & Visual Production','Videography • Photography • Adobe Premiere Pro • Adobe After Effects (Motion Graphics & Animation) • Adobe Photoshop • Inkscape • Canva • Script Writing & Cinematography'],
+['Teaching, Writing & Tech','Teaching Media & Material Development • Business Writing • Creative Writing • Broadcasting • Prompt Engineering (AI Utilisation) • Microsoft Word & Excel'],
+['Languages & Performance','Bahasa Indonesia (Native) • Basa Jowo (Native) • English (CEFR C1) • Ventriloquism • Guitar • Acting & Drama • Taekwondo (2nd Dan)'],
+['Interests','Linguistic Research • Education Research • Amateur Thesis Consultant • Petting a cat']
+]};
 const ks=Object.keys(CV);let cur=ks[0];
 function cv(){$('#cvtabs').innerHTML=ks.map(k=>`<button class="cv-tab whitespace-nowrap px-4 py-3 text-sm font-semibold text-[var(--soft)] border-b-2 border-transparent hover:text-[var(--ink)]" role="tab" data-k="${k}" aria-selected="${k===cur}">${k}</button>`).join('');
 $('#cvlist').innerHTML=CV[cur].map(r=>`<li class="py-4 grid sm:grid-cols-[1fr_1.4fr] gap-1 sm:gap-6"><span class="font-semibold">${r[0]}</span><span class="text-sm text-[var(--body)]">${r[1]}</span></li>`).join('')}
